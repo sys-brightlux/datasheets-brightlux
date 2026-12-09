@@ -258,5 +258,12 @@
         "descricao": "Documento técnico ou folha de dados para o produto DRW-CONECTOR-LINEAR-3P-IP68.",
         "categoria": "Luminárias Lineares",
         "arquivo": "arquivos/DRW-CONECTOR-LINEAR-3P-IP68.pdf"
+    },
+    {
+        "id": 57,
+        "produto": "DATASHEET_PROJETOR_CRYF_RGBW_26-12-08",
+        "descricao": "Documento técnico ou folha de dados para o produto DATASHEET_PROJETOR_CRYF_RGBW_26-12-08.",
+        "categoria": "Projetores",
+        "arquivo": "arquivos/DATASHEET_PROJETOR_CRYF_RGBW_26-12-08.pdf"
     }
 ]
